@@ -133,3 +133,5 @@ Las pruebas de integración se ejecutaron con **Postman** y se verificaron direc
 ## 8. Conclusiones
 
 La implementación del sistema backend con **Java, Spring Boot y PostgreSQL** cumple satisfactoriamente con los requerimientos operativos para la gestión de prácticas profesionales. La aplicación de herencia `JOINED` eliminó la redundancia de datos entre los distintos actores del sistema, mientras que las validaciones con *Jakarta Validation*, la auditoría automática (`@EnableJpaAuditing`) y la gestión transaccional (`@Transactional`) garantizaron la consistencia, seguridad y trazabilidad de cada operación CRUD diferenciada por perfil.
+
+https://github.com/b-varas/eva3_varas_brayan_web2.git
